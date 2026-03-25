@@ -3,6 +3,19 @@
 {
   "compileOnSave": false,
   "compilerOptions": {
+
+
+    //Generar alias
+
+    "baseUrl":".",
+    "paths":{
+      "@environments/*" : ["src/environments/*"]
+
+    },
+
+    //solo esos dos
+
+    
     "strict": true,
     "noImplicitOverride": true,
     "noPropertyAccessFromIndexSignature": true,
